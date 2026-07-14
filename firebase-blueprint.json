@@ -1,0 +1,152 @@
+{
+  "collections": {
+    "users": {
+      "description": "Registered users with their roles (operator, client, team, admin)",
+      "fields": {
+        "uid": "string",
+        "email": "string",
+        "displayName": "string",
+        "profile": "string"
+      }
+    },
+    "quoteRequests": {
+      "description": "Client quote requests",
+      "fields": {
+        "id": "string",
+        "clientName": "string",
+        "projectName": "string",
+        "projectDescription": "string",
+        "status": "string",
+        "createdAt": "string"
+      }
+    },
+    "proposals": {
+      "description": "Generated commercial proposals",
+      "fields": {
+        "id": "string",
+        "quoteId": "string",
+        "clientId": "string",
+        "clientName": "string",
+        "title": "string",
+        "projectName": "string",
+        "description": "string",
+        "budget": "number",
+        "deadline": "string",
+        "status": "string",
+        "scopeDetails": "map"
+      }
+    },
+    "projects": {
+      "description": "Active and completed projects",
+      "fields": {
+        "id": "string",
+        "name": "string",
+        "description": "string",
+        "client": "string",
+        "projectScope": "string",
+        "type": "string",
+        "priority": "string",
+        "startDate": "string",
+        "endDate": "string",
+        "budget": "string",
+        "milestones": "array",
+        "teamMembers": "array",
+        "technologies": "array",
+        "features": "array",
+        "status": "string",
+        "validations": "array",
+        "assets": "array"
+      }
+    },
+    "contracts": {
+      "description": "Contracts signed by clients",
+      "fields": {
+        "id": "string",
+        "proposalId": "string",
+        "projectId": "string",
+        "clientId": "string",
+        "clientName": "string",
+        "amount": "number",
+        "title": "string",
+        "terms": "string",
+        "status": "string",
+        "signedAt": "string",
+        "projectName": "string"
+      }
+    },
+    "invoices": {
+      "description": "Financial invoices",
+      "fields": {
+        "id": "string",
+        "clientId": "string",
+        "clientName": "string",
+        "projectId": "string",
+        "projectName": "string",
+        "amount": "number",
+        "issueDate": "string",
+        "dueDate": "string",
+        "status": "string"
+      }
+    },
+    "projectArtifacts": {
+      "description": "Wizards, design and modeling artifacts generated for projects",
+      "fields": {
+        "projectId": "string",
+        "planning": "map",
+        "data_modeling": "map",
+        "api_design": "map",
+        "interface_ux": "map",
+        "backend_development": "map",
+        "developmentPlan": "map",
+        "commitHistory": "array"
+      }
+    },
+    "conversations": {
+      "description": "Communication hub chat threads",
+      "fields": {
+        "id": "string",
+        "name": "string",
+        "participants": "array",
+        "project": "string",
+        "avatarUrl": "string",
+        "lastMessage": "string",
+        "unreadCount": "number",
+        "lastMessageTimestamp": "string"
+      }
+    },
+    "messages": {
+      "description": "Individual messages in a chat thread",
+      "fields": {
+        "id": "string",
+        "conversationId": "string",
+        "senderId": "string",
+        "text": "string",
+        "timestamp": "string"
+      }
+    },
+    "appointments": {
+      "description": "Calendar appointments and meetings",
+      "fields": {
+        "id": "string",
+        "title": "string",
+        "type": "string",
+        "date": "string",
+        "time": "string",
+        "with": "array",
+        "notes": "string"
+      }
+    },
+    "tickets": {
+      "description": "Support tickets",
+      "fields": {
+        "id": "string",
+        "subject": "string",
+        "priority": "string",
+        "description": "string",
+        "status": "string",
+        "lastUpdate": "string",
+        "createdAt": "string"
+      }
+    }
+  }
+}
