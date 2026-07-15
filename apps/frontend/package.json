@@ -1,0 +1,33 @@
+{
+  "name": "nexus-frontend",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "@google/genai": "^0.15.0",
+    "classcat": "^5.0.5",
+    "firebase": "^12.16.0",
+    "jszip": "latest",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-flow-renderer": "^10.3.17",
+    "react-is": "^19.2.7",
+    "recharts": "^3.3.0",
+    "zustand": "^5.0.8"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.50.0",
+    "@types/node": "^22.14.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "typescript": "~5.8.2",
+    "vite": "^6.2.0",
+    "vitest": "^3.0.0"
+  }
+}
